@@ -1,12 +1,34 @@
+# Hi, I'm Yash Patel 👋
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=yash232323&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=yash232323&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yash232323&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Final-Year B.Tech CSE (AI) Student | Aspiring Software Developer
+
+I'm a Computer Science student passionate about software development, problem-solving, and building practical applications.
+
+- 🎓 B.Tech in Computer Science & Engineering (AI) – Parul University
+- 💻 Interested in Software Development and Full Stack Development
+- 🌱 Continuously learning Java, Python, JavaScript and web technologies
+- 🚀 Building academic and personal projects
+- 🎯 Looking for entry-level software development opportunities
+
+### 💻 Technical Skills
+
+- **Languages:** Java, C, Python, JavaScript
+- **Web:** HTML, CSS
+- **Database:** SQL, MySQL
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** Software Development, Artificial Intelligence, Web Development
+
+### 🚀 Featured Projects
+
+- **AI Municipal Chatbot** – Explore my municipal chatbot project.
+- **MEAN Stack** – Explore my web development work.
+- **Netflix Clone** – A frontend development project.
+
+### 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/yash-patel-3512192a1)
+- GitHub: [@yash232323](https://github.com/yash232323)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=yash232323&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐ Thanks for visiting my profile!
